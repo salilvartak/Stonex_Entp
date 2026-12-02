@@ -32,14 +32,17 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="home-typography min-h-screen">
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-40 pb-12 bg-gradient-to-br from-primary to-secondary">
+        <section className="pt-40 pb-20 bg-gradient-to-br from-primary to-secondary">
           <div className="container mx-auto px-4">
             <div className="max-w-3xl">
-              <h1 className="font-heading font-bold text-4xl md:text-5xl text-primary-foreground mb-4">
+              <span className="eyebrow text-accent font-semibold uppercase tracking-wider text-sm mb-3 block">
+                Get in Touch
+              </span>
+              <h1 className="font-heading font-bold text-4xl md:text-5xl text-primary-foreground mb-6">
                 Contact Us
               </h1>
               <p className="text-xl text-primary-foreground/90">
@@ -50,17 +53,17 @@ const Contact = () => {
         </section>
 
         {/* Quick Contact Info */}
-        <section className="py-16 bg-muted/40">
+        <section className="py-20 bg-muted">
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-3 gap-6">
               {/* Address */}
               <div className="group relative bg-card p-6 pt-8 rounded-2xl shadow-md border border-border/50 flex items-start gap-4 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1.5 hover:border-accent/50">
                 <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-accent to-primary" />
-                <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
-                  <MapPin className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-colors duration-300" />
+                <div className="w-14 h-14 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0 group-hover:scale-110 transition-all duration-300">
+                  <MapPin className="h-6 w-6 text-accent" />
                 </div>
                 <div>
-                  <h3 className="font-heading font-semibold text-lg text-foreground mb-2">Address</h3>
+                  <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Address</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     Kotdi, Dariba, Teh: Railmagra,<br />
                     Dist: Rajsamand, Rajasthan, Pin:313211, India
@@ -71,27 +74,27 @@ const Contact = () => {
               {/* Phone */}
               <div className="group relative bg-card p-6 pt-8 rounded-2xl shadow-md border border-border/50 flex items-start gap-4 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1.5 hover:border-accent/50">
                 <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-accent to-primary" />
-                <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
-                  <Phone className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-colors duration-300" />
+                <div className="w-14 h-14 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0 group-hover:scale-110 transition-all duration-300">
+                  <Phone className="h-6 w-6 text-accent" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="font-heading font-semibold text-lg text-foreground mb-2">Phone</h3>
-                  <a href="tel:+919928157991" className="text-accent hover:underline block text-sm">+91 99281 57991</a>
-                  <a href="tel:+919929702991" className="text-accent hover:underline block text-sm">+91 99297 02991</a>
-                  <a href="tel:+918112290501" className="text-accent hover:underline block text-sm">+91 81122 90501</a>
+                  <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Phone</h3>
+                  <a href="tel:+919928157991" className="text-foreground font-medium hover:text-accent transition-colors block text-sm">+91 99281 57991</a>
+                  <a href="tel:+919929702991" className="text-foreground font-medium hover:text-accent transition-colors block text-sm">+91 99297 02991</a>
+                  <a href="tel:+918112290501" className="text-foreground font-medium hover:text-accent transition-colors block text-sm">+91 81122 90501</a>
                 </div>
               </div>
 
               {/* Email */}
               <div className="group relative bg-card p-6 pt-8 rounded-2xl shadow-md border border-border/50 flex items-start gap-4 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1.5 hover:border-accent/50">
                 <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-accent to-primary" />
-                <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
-                  <Mail className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-colors duration-300" />
+                <div className="w-14 h-14 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0 group-hover:scale-110 transition-all duration-300">
+                  <Mail className="h-6 w-6 text-accent" />
                 </div>
                 <div className="space-y-1 min-w-0">
-                  <h3 className="font-heading font-semibold text-lg text-foreground mb-2">Email</h3>
-                  <a href="mailto:info@stonexenterprises.com" className="text-accent hover:underline block text-sm break-all">Stonex.enterprises8801@gmail.com</a>
-                  <a href="mailto:sales@stonexenterprises.com" className="text-accent hover:underline block text-sm break-all">Dootanujkumar@gmail.com</a>
+                  <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Email</h3>
+                  <a href="mailto:info@stonexenterprises.com" className="text-foreground font-medium hover:text-accent transition-colors block text-sm break-all">Stonex.enterprises8801@gmail.com</a>
+                  <a href="mailto:sales@stonexenterprises.com" className="text-foreground font-medium hover:text-accent transition-colors block text-sm break-all">Dootanujkumar@gmail.com</a>
                 </div>
               </div>
             </div>
@@ -113,15 +116,16 @@ const Contact = () => {
         </section>*/}
 
         {/* Inquiry Form */}
-        <section className="py-16 bg-background">
+        <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
-              <div className="text-center mb-8">
-                <h2 className="font-heading font-bold text-2xl text-foreground mb-2">Send Us an Inquiry</h2>
+              <div className="text-center mb-10">
+                <span className="eyebrow text-accent font-semibold uppercase tracking-wider text-sm mb-3 block">Inquiry Form</span>
+                <h2 className="font-heading font-bold text-3xl text-foreground mb-4">Send Us an Inquiry</h2>
                 <p className="text-muted-foreground">Fill out the form below and we'll get back to you within 24 hours</p>
               </div>
               
-              <div className="bg-card p-8 rounded-lg shadow-md">
+              <div className="bg-card p-8 rounded-2xl border border-border shadow-md">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-4">
                     <div>

@@ -65,7 +65,7 @@ const ProductApplications = () => {
 
   if (!product) {
     return (
-        <div className="min-h-screen flex flex-col bg-background">
+        <div className="home-typography min-h-screen flex flex-col">
             <Header />
             <div className="flex-1 flex flex-col items-center justify-center pt-20">
                 <h1 className="text-2xl font-bold mb-4 text-foreground">Application data not found for {productId}</h1>
@@ -82,11 +82,10 @@ const ProductApplications = () => {
       
       <main className="overflow-x-clip">
         {/* Header Section - navy banner, same as the home page hero/CTA */}
-        <section className="pt-40 pb-20 bg-gradient-to-br from-primary via-primary to-secondary relative overflow-hidden text-center">
-          <div className="absolute top-0 left-0 w-72 h-72 bg-accent/10 rounded-full -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-accent/10 rounded-full translate-x-1/3 translate-y-1/3" />
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="inline-block mb-4">
+        <section className="pt-40 pb-20 bg-gradient-to-br from-primary to-secondary">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl">
+            <div className="inline-block mb-6">
                 <Link to={`/products/${productId}`} className="flex items-center text-primary-foreground/70 hover:text-accent transition-colors text-sm font-medium">
                     <ArrowLeft className="mr-2 h-4 w-4" />
                     Back to Product Details
@@ -95,16 +94,17 @@ const ProductApplications = () => {
             <span className="eyebrow text-accent font-semibold uppercase tracking-wider text-sm mb-3 block">
                 Application Across Industries
             </span>
-            <h1 className="text-4xl md:text-5xl font-heading font-bold text-primary-foreground mb-4">
+            <h1 className="text-4xl md:text-5xl font-heading font-bold text-primary-foreground mb-6">
                 {product.title}
             </h1>
-            <p className="text-lg text-primary-foreground/90 max-w-2xl mx-auto">
+            <p className="text-xl text-primary-foreground/90">
                 {product.intro ? (
                   <RichText text={product.intro} />
                 ) : (
                   <>Explore the versatile industrial uses and technical benefits of our premium {product.name}.</>
                 )}
             </p>
+            </div>
           </div>
         </section>
 
@@ -131,7 +131,7 @@ const ProductApplications = () => {
 
               <motion.h2
                 {...slideIn(index % 2 === 0 ? 100 : -100, 0.15, reduceMotion)}
-                className="text-3xl font-bold text-foreground border-l-4 border-accent pl-4 mb-6"
+                className="text-3xl font-bold text-foreground mb-6"
               >
                 {section.title}
               </motion.h2>
@@ -149,7 +149,7 @@ const ProductApplications = () => {
                       <div className="w-9 h-9 rounded-lg bg-primary ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                         <Icon className="h-5 w-5 text-accent" />
                       </div>
-                      <span className="text-muted-foreground text-lg leading-snug [&_strong]:text-foreground">
+                      <span className="text-muted-foreground text-base leading-relaxed [&_strong]:text-foreground">
                           <span className="font-heading font-bold text-foreground">{point.title}: </span>
                           <RichText text={point.description} />
                         </span>
@@ -172,7 +172,7 @@ const ProductApplications = () => {
                         <div className="w-9 h-9 rounded-lg bg-primary ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                           <Icon className="h-5 w-5 text-accent" />
                         </div>
-                        <span className="text-muted-foreground text-lg leading-snug [&_strong]:text-foreground">
+                        <span className="text-muted-foreground text-base leading-relaxed [&_strong]:text-foreground">
                             <span className="font-heading font-bold text-foreground">{point.title}: </span>
                             <RichText text={point.description} />
                           </span>
