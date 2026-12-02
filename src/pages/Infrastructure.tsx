@@ -42,17 +42,20 @@ const Infrastructure = () => {
   const [activePlant, setActivePlant] = useState(plants[0]);
 
   return (
-    <div className="min-h-screen">
+    <div className="home-typography min-h-screen">
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-40 pb-16 bg-gradient-to-br from-primary to-secondary">
+        <section className="pt-40 pb-20 bg-gradient-to-br from-primary to-secondary">
           <div className="container mx-auto px-4">
             <div className="max-w-3xl">
+              <span className="eyebrow text-accent font-semibold uppercase tracking-wider text-sm mb-3 block">
+                Infrastructure
+              </span>
               <h1 className="font-heading font-bold text-4xl md:text-5xl text-primary-foreground mb-6">
                 Our Infrastructure
               </h1>
-              <p className="text-xl font-bold text-primary-foreground/90">
+              <p className="text-xl text-primary-foreground/90">
                 World Class Infrastructure & Advanced Technology for Precision Mineral Processing
               </p>
             </div>
@@ -60,7 +63,7 @@ const Infrastructure = () => {
         </section>
 
         {/* Infrastructure Overview */}
-        <section className="py-16 bg-background">
+        <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="font-heading font-bold text-3xl text-foreground mb-6">
@@ -71,31 +74,31 @@ const Infrastructure = () => {
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
-              <div className="bg-card p-6 rounded-lg shadow-md text-center">
-                <div className="font-heading font-bold text-3xl text-accent mb-2">9</div>
-                <p className="text-muted-foreground">Manufacturing Plants</p>
+              <div className="bg-card p-6 rounded-2xl border border-border border-t-4 border-t-accent shadow-sm text-center">
+                <div className="stat-number text-foreground mb-2">9</div>
+                <p className="stat-label text-muted-foreground">Manufacturing Plants</p>
               </div>
-              <div className="bg-card p-6 rounded-lg shadow-md text-center">
-                <div className="font-heading font-bold text-3xl text-accent mb-2">4</div>
-                <p className="text-muted-foreground">Mining Locations</p>
+              <div className="bg-card p-6 rounded-2xl border border-border border-t-4 border-t-accent shadow-sm text-center">
+                <div className="stat-number text-foreground mb-2">4</div>
+                <p className="stat-label text-muted-foreground">Mining Locations</p>
               </div>
-              <div className="bg-card p-6 rounded-lg shadow-md text-center">
-                <div className="font-heading font-bold text-3xl text-accent mb-2">1</div>
-                <p className="text-muted-foreground">Warehouse Locations</p>
+              <div className="bg-card p-6 rounded-2xl border border-border border-t-4 border-t-accent shadow-sm text-center">
+                <div className="stat-number text-foreground mb-2">1</div>
+                <p className="stat-label text-muted-foreground">Warehouse Locations</p>
               </div>
-              <div className="bg-card p-6 rounded-lg shadow-md text-center">
-                <div className="font-heading font-bold text-3xl text-accent mb-2">230,000+ MT</div>
-                <p className="text-muted-foreground">Annual Production</p>
+              <div className="bg-card p-6 rounded-2xl border border-border border-t-4 border-t-accent shadow-sm text-center">
+                <div className="stat-number text-foreground mb-2">230,000+ MT</div>
+                <p className="stat-label text-muted-foreground">Annual Production</p>
               </div>
             </div>
           </div>
         </section>
 
         {/* --- INTERACTIVE MINES SECTION --- */}
-        <section className="py-16 bg-muted">
+        <section className="py-20 bg-muted">
           <div className="container mx-auto px-4">
             <div className="flex items-center gap-3 mb-8">
-              <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
+              <div className="w-12 h-12 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                 <Mountain className="h-6 w-6 text-accent" />
               </div>
               <h2 className="font-heading font-bold text-2xl text-foreground">Mining Locations</h2>
@@ -111,8 +114,8 @@ const Infrastructure = () => {
                     onMouseEnter={() => setActiveMine(mine)}
                     className={`p-5 rounded-lg shadow-sm flex items-start gap-4 cursor-pointer transition-all duration-300 border-2 ${
                       activeMine.name === mine.name 
-                        ? "bg-white border-accent scale-[1.02]" 
-                        : "bg-card border-transparent hover:bg-white"
+                        ? "bg-card border-accent shadow-md scale-[1.02]" 
+                        : "bg-card border-transparent hover:border-accent/40"
                     }`}
                   >
                     <MapPin className={`h-5 w-5 shrink-0 mt-1 transition-colors ${
@@ -143,10 +146,10 @@ const Infrastructure = () => {
         </section>
 
         {/* --- INTERACTIVE PLANTS SECTION --- */}
-        <section className="py-16 bg-background">
+        <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="flex items-center gap-3 mb-8">
-              <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
+              <div className="w-12 h-12 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                 <Factory className="h-6 w-6 text-accent" />
               </div>
               <h2 className="font-heading font-bold text-2xl text-foreground">Manufacturing Plants &amp; Google Map Locations</h2>
@@ -177,8 +180,8 @@ const Infrastructure = () => {
                     onMouseEnter={() => setActivePlant(plant)}
                     className={`p-4 rounded-lg shadow-sm flex items-center justify-between cursor-pointer transition-all duration-300 border-l-4 ${
                        activePlant.name === plant.name 
-                        ? "bg-accent/5 border-accent shadow-md" 
-                        : "bg-card border-transparent hover:bg-accent/5"
+                        ? "bg-card border-accent shadow-md" 
+                        : "bg-card border-transparent hover:border-accent/40"
                     }`}
                   >
                     <div className="flex flex-col">
@@ -188,7 +191,7 @@ const Infrastructure = () => {
                       <span className="text-muted-foreground text-sm">{plant.location}</span>
                     </div>
                     {activePlant.name === plant.name && (
-                         <MapPin className="h-4 w-4 text-accent animate-pulse" />
+                         <MapPin className="h-4 w-4 shrink-0 text-accent animate-pulse" />
                     )}
                   </div>
                 ))}
@@ -201,12 +204,12 @@ const Infrastructure = () => {
         </section>
 
         {/* Laboratory */}
-        <section className="py-16 bg-muted">
+        <section className="py-20 bg-muted">
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="order-2 lg:order-1">
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
+                  <div className="w-12 h-12 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                     <FlaskConical className="h-6 w-6 text-accent" />
                   </div>
                   <h2 className="font-heading font-bold text-2xl text-foreground">Advanced Quality Control Laboratory</h2>
@@ -221,7 +224,7 @@ const Infrastructure = () => {
                 <ul className="space-y-3">
                   {["Particle Size Distribution (PSD) Analysis", "Chemical Composition Analysis", "Brightness & Whiteness Testing", "Moisture Content Analysis", "Oil Absorption Testing"].map((test) => (
                     <li key={test} className="flex items-center gap-3">
-                      <div className="w-2 h-2 bg-accent rounded-full" />
+                      <div className="w-2 h-2 bg-accent rounded-full shrink-0" />
                       <span className="text-foreground font-bold">{test}</span>
                     </li>
                   ))}
@@ -239,7 +242,7 @@ const Infrastructure = () => {
         </section>
 
         {/* Warehouse */}
-        <section className="py-16 bg-background">
+        <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
@@ -251,7 +254,7 @@ const Infrastructure = () => {
               </div>
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
+                  <div className="w-12 h-12 bg-primary rounded-xl ring-2 ring-accent/60 flex items-center justify-center shrink-0">
                     <Warehouse className="h-6 w-6 text-accent" />
                   </div>
                   <h2 className="font-heading font-bold text-2xl text-foreground">Warehousing</h2>
@@ -260,7 +263,7 @@ const Infrastructure = () => {
                   Large-capacity warehousing facilities strategically located for efficient storage and distribution across India.
                 </p>
                 <div className="space-y-4">
-                  <div className="bg-card p-5 rounded-lg shadow-sm">
+                  <div className="bg-card p-5 rounded-2xl border border-border shadow-sm">
                     <div className="flex items-center gap-3 mb-2">
                       <MapPin className="h-5 w-5 text-accent" />
                       <h4 className="font-heading font-semibold text-foreground">Nashik, Maharashtra</h4>
